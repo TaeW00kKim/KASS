@@ -1,0 +1,17 @@
+{
+    "sex": "Category",
+    "income": "Category",
+    "race": "Category",
+    "relationship": "Category",
+    "workclass": "Category",
+    "marital-status": "Category",
+    "occupation": "Category",
+    "education": "Category",
+    "native-country": "Category",
+    "education-num": "Integer",
+    "age": "Integer",
+    "hours-per-week": "Integer",
+    "capital-loss": "Integer",
+    "capital-gain": "Integer",
+    "fnlwgt": "Integer"
+}

@@ -1,0 +1,20 @@
+{
+    "Weekend": "Category",
+    "Revenue": "Category",
+    "VisitorType": "Category",
+    "OperatingSystems": "Category",
+    "Region": "Category",
+    "Month": "Category",
+    "Browser": "Category",
+    "TrafficType": "Category",
+    "SpecialDay": "Integer",
+    "Informational": "Integer",
+    "Administrative": "Integer",
+    "ProductRelated": "Integer",
+    "Informational_Duration": "Real",
+    "BounceRates": "Real",
+    "PageValues": "Real",
+    "Administrative_Duration": "Real",
+    "ExitRates": "Real",
+    "ProductRelated_Duration": "Real"
+}

@@ -1,0 +1,7 @@
+dataset,model,k,eta,alpha,num_success,average_total_time,restart_rate_mean
+Insurance,KASS,2,1,0.002692,1,46.426186,1.445412
+Insurance,KASS,2,1,0.055312,1,47.046846,0.111325
+Insurance,KASS,5,1,0.002692,0,,
+Insurance,KASS,5,1,0.055312,1,53.225303,0.267677
+Insurance,KASS,10,1,0.002692,0,,
+Insurance,KASS,10,1,0.055312,1,56.912695,0.677452
